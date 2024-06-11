@@ -2,4 +2,4 @@
 
 ## helloworld
 
-[page1](page1.md)
+[page1](wiki/page1.md)
