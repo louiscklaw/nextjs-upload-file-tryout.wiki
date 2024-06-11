@@ -2,4 +2,4 @@
 
 ## helloworld
 
-[page1](wiki/page1)
+[wiki/page1](wiki/page1)
